@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PowerZone Gym – San Justo, Buenos Aires</title>
+  <meta name="description" content="PowerZone Gym – el gimnasio premium de San Justo. Para principiantes y avanzados. Resultados reales." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rajdhani:wght@400;500;600;700&family=DM+Sans:ital,wght@0,200;0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body class="loading">
+
+  <!-- ════ PAGE LOADER ════ -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">POWER<span>ZONE</span></div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <p class="loader-pct" id="loaderPct">0%</p>
+    </div>
+  </div>
+
+  <!-- ════ CURSOR (desktop) ════ -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ════════════════ NAVBAR ════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        POWER<span>ZONE</span>
+        <span class="logo-dot" aria-hidden="true"></span>
+      </a>
+      <nav class="nav-links" id="navLinks" role="navigation" aria-label="Menú principal">
+        <a href="#about"    class="nav-link">Nosotros</a>
+        <a href="#plans"    class="nav-link">Planes</a>
+        <a href="#schedule" class="nav-link">Horarios</a>
+        <a href="#trainers" class="nav-link">Equipo</a>
+        <a href="#gallery"  class="nav-link">Galería</a>
+        <a href="#contact"  class="nav-cta">EMPEZAR AHORA</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span class="ham-line" aria-hidden="true"></span>
+        <span class="ham-line" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ════════════════ HERO ════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920&q=85" alt="" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-grid" aria-hidden="true">
+      <div class="hg-line"></div><div class="hg-line"></div>
+      <div class="hg-line"></div><div class="hg-line"></div>
+    </div>
+    <div class="hero-orbs" aria-hidden="true">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="ey-bar" aria-hidden="true"></span>
+        <span>SAN JUSTO · BUENOS AIRES · EST. 2017</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="ht-row"><span class="ht-in ht-in1">SUPERA</span></span>
+        <span class="ht-row"><span class="ht-in ht-in2">TUS <em>LÍMITES</em></span></span>
+        <span class="ht-row"><span class="ht-in ht-in3 ht-outline">— HOY.</span></span>
+      </h1>
+      <p class="hero-sub">
+        Entrenamiento de élite · Equipamiento premium<br>
+        Una comunidad que te impulsa al siguiente nivel.
+      </p>
+      <div class="hero-ctas">
+        <a href="#plans" class="btn btn-primary">
+          VER PLANES
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#about" class="btn btn-ghost">CONOCER MÁS</a>
+      </div>
+    </div>
+
+    <div class="hero-stats" aria-label="Estadísticas del gimnasio">
+      <div class="hs-item">
+        <strong class="hs-num" data-count="500" data-suffix="+">500+</strong>
+        <span class="hs-lbl">Socios activos</span>
+      </div>
+      <div class="hs-sep" aria-hidden="true"></div>
+      <div class="hs-item">
+        <strong class="hs-num" data-count="15" data-suffix="+">15+</strong>
+        <span class="hs-lbl">Disciplinas</span>
+      </div>
+      <div class="hs-sep" aria-hidden="true"></div>
+      <div class="hs-item">
+        <strong class="hs-num" data-count="8" data-suffix="">8</strong>
+        <span class="hs-lbl">Años de trayectoria</span>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <div class="sh-wheel"><div class="sh-dot"></div></div>
+      <span>SCROLL</span>
+    </div>
+    <div class="hero-num" aria-hidden="true">01</div>
+  </section>
+
+  <!-- ════════════════ MARQUEE ════════════════ -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span>FUERZA</span><span class="mx">✦</span>
+      <span>RESISTENCIA</span><span class="mx">✦</span>
+      <span>DISCIPLINA</span><span class="mx">✦</span>
+      <span>POTENCIA</span><span class="mx">✦</span>
+      <span>SUPERACIÓN</span><span class="mx">✦</span>
+      <span>RENDIMIENTO</span><span class="mx">✦</span>
+      <span>FUERZA</span><span class="mx">✦</span>
+      <span>RESISTENCIA</span><span class="mx">✦</span>
+      <span>DISCIPLINA</span><span class="mx">✦</span>
+      <span>POTENCIA</span><span class="mx">✦</span>
+      <span>SUPERACIÓN</span><span class="mx">✦</span>
+      <span>RENDIMIENTO</span><span class="mx">✦</span>
+    </div>
+  </div>
+
+  <!-- ════════════════ ABOUT ════════════════ -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+
+      <div class="about-visual">
+        <div class="av-frame reveal">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80" alt="Entrenamiento en PowerZone Gym" loading="lazy" />
+          <div class="av-corner av-tl" aria-hidden="true"></div>
+          <div class="av-corner av-br" aria-hidden="true"></div>
+          <div class="av-stripe" aria-hidden="true"></div>
+        </div>
+        <div class="av-badge reveal rd1" aria-hidden="true">
+          <span class="avb-num">+500</span>
+          <span class="avb-txt">SOCIOS<br>ACTIVOS</span>
+        </div>
+        <div class="av-tag reveal rd2" aria-hidden="true">⚡ ZONA DE POTENCIA</div>
+      </div>
+
+      <div class="about-copy">
+        <div class="section-eyebrow reveal">
+          <span class="ey-line" aria-hidden="true"></span>
+          <span>// 01 — SOBRE NOSOTROS</span>
+        </div>
+        <h2 class="section-title reveal rd1">
+          TU MEJOR<br>
+          <em>VERSIÓN</em><br>
+          EMPIEZA ACÁ.
+        </h2>
+        <p class="body-text reveal rd2">
+          En PowerZone no importa si es tu primer día en un gym o si entrenás hace años. Creamos un espacio donde cada persona encuentra el desafío que necesita para superarse, física y mentalmente.
+        </p>
+        <p class="body-text reveal rd2">
+          Nuestro equipo te acompaña en cada etapa: planes adaptados a tu nivel, resultados medibles y una comunidad que te motiva a no parar.
+        </p>
+        <ul class="about-feats reveal rd3">
+          <li>
+            <span class="af-num">01</span>
+            <div><strong>Para todos los niveles</strong><span>Desde principiantes absolutos hasta atletas avanzados</span></div>
+          </li>
+          <li>
+            <span class="af-num">02</span>
+            <div><strong>Entrenadores certificados</strong><span>Profesionales que diseñan tu plan y te guían semana a semana</span></div>
+          </li>
+          <li>
+            <span class="af-num">03</span>
+            <div><strong>Bienestar físico y mental</strong><span>Disciplinas que mejoran tu cuerpo, tu energía y tu cabeza</span></div>
+          </li>
+          <li>
+            <span class="af-num">04</span>
+            <div><strong>Comunidad que motiva</strong><span>Un ambiente de superación real que te hace volver cada día</span></div>
+          </li>
+        </ul>
+        <div class="reveal rd4">
+          <a href="#plans" class="btn btn-primary">
+            ELEGÍ TU PLAN
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ PLANS ════════════════ -->
+  <section class="plans section" id="plans">
+    <div class="container">
+      <div class="section-header center reveal">
+        <div class="section-eyebrow">
+          <span class="ey-line" aria-hidden="true"></span>
+          <span>// 02 — MEMBRESÍAS</span>
+        </div>
+        <h2 class="section-title">EL PLAN <em>PERFECTO</em><br>PARA VOS.</h2>
+        <p class="section-sub">Sin letra chica. Sin excusas. Solo resultados.</p>
+      </div>
+
+      <div class="plans-grid">
+
+        <!-- Plan Diario -->
+        <div class="plan-card reveal rd1">
+          <span class="pc-bg-num" aria-hidden="true">01</span>
+          <p class="pc-tier">BÁSICO</p>
+          <h3 class="pc-name">PASE<br>DIARIO</h3>
+          <div class="pc-price"><span class="pc-cur">$</span><span class="pc-amt">2.500</span></div>
+          <p class="pc-period">por sesión</p>
+          <div class="pc-rule" aria-hidden="true"></div>
+          <ul class="pc-feats">
+            <li class="on">Acceso completo 1 día</li>
+            <li class="on">Sala de musculación</li>
+            <li class="on">Vestuarios</li>
+            <li class="off">Clases grupales</li>
+            <li class="off">Plan de entrenamiento</li>
+          </ul>
+          <button class="btn btn-ghost plan-btn full" data-plan="Pase Diario">CONSULTAR</button>
+        </div>
+
+        <!-- Plan Mensual — DESTACADO -->
+        <div class="plan-card plan-feat reveal rd2">
+          <div class="pc-top-bar">★ MÁS ELEGIDO</div>
+          <span class="pc-bg-num" aria-hidden="true">02</span>
+          <p class="pc-tier">ESENCIAL</p>
+          <h3 class="pc-name">MENSUAL</h3>
+          <div class="pc-price"><span class="pc-cur">$</span><span class="pc-amt">18.000</span></div>
+          <p class="pc-period">por mes · acceso ilimitado</p>
+          <div class="pc-rule" aria-hidden="true"></div>
+          <ul class="pc-feats">
+            <li class="on">Acceso ilimitado el mes</li>
+            <li class="on">Sala de musculación</li>
+            <li class="on">Vestuarios y lockers</li>
+            <li class="on">Clases grupales incluidas</li>
+            <li class="off">Plan personalizado</li>
+          </ul>
+          <button class="btn btn-primary plan-btn full" data-plan="Mensual">
+            CONSULTAR
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="pc-glow" aria-hidden="true"></div>
+        </div>
+
+        <!-- Plan Trimestral -->
+        <div class="plan-card reveal rd3">
+          <span class="pc-bg-num" aria-hidden="true">03</span>
+          <p class="pc-tier">AVANZADO</p>
+          <h3 class="pc-name">TRIMES-<br>TRAL</h3>
+          <div class="pc-price"><span class="pc-cur">$</span><span class="pc-amt">45.000</span></div>
+          <p class="pc-period">3 meses · ahorrás 17%</p>
+          <div class="pc-rule" aria-hidden="true"></div>
+          <ul class="pc-feats">
+            <li class="on">Acceso ilimitado 3 meses</li>
+            <li class="on">Sala de musculación</li>
+            <li class="on">Vestuarios y lockers</li>
+            <li class="on">Clases grupales incluidas</li>
+            <li class="on">Plan personalizado</li>
+          </ul>
+          <button class="btn btn-ghost plan-btn full" data-plan="Trimestral">CONSULTAR</button>
+        </div>
+
+        <!-- Plan Anual -->
+        <div class="plan-card plan-elite reveal rd4">
+          <span class="pc-bg-num" aria-hidden="true">04</span>
+          <p class="pc-tier">ELITE ★</p>
+          <h3 class="pc-name">ANUAL</h3>
+          <div class="pc-price"><span class="pc-cur">$</span><span class="pc-amt">150.000</span></div>
+          <p class="pc-period">1 año · ahorrás 30%</p>
+          <div class="pc-rule" aria-hidden="true"></div>
+          <ul class="pc-feats">
+            <li class="on">Acceso ilimitado todo el año</li>
+            <li class="on">Sala de musculación</li>
+            <li class="on">Vestuarios y lockers VIP</li>
+            <li class="on">Clases grupales incluidas</li>
+            <li class="on">Plan personalizado</li>
+            <li class="on">Seguimiento mensual con coach</li>
+          </ul>
+          <button class="btn btn-primary plan-btn full" data-plan="Anual">
+            CONSULTAR
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ SCHEDULE ════════════════ -->
+  <section class="schedule section" id="schedule">
+    <div class="container sched-grid">
+
+      <div class="sched-copy">
+        <div class="section-eyebrow reveal">
+          <span class="ey-line" aria-hidden="true"></span>
+          <span>// 03 — HORARIOS</span>
+        </div>
+        <h2 class="section-title reveal rd1">
+          SIEMPRE<br><em>ABIERTO</em><br>PARA VOS.
+        </h2>
+        <p class="body-text reveal rd2">
+          Organizá tu rutina con total libertad. Horarios amplios diseñados para que nunca falte el tiempo para entrenarte.
+        </p>
+        <div class="reveal rd3">
+          <a href="#contact" class="btn btn-primary">
+            EMPEZAR HOY
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="sched-rows" role="list">
+
+        <div class="sched-row reveal rd1" role="listitem" id="sched-lv">
+          <div class="sr-days">
+            <span class="sr-pill">LUN</span>
+            <span class="sr-pill">MAR</span>
+            <span class="sr-pill">MIÉ</span>
+            <span class="sr-pill">JUE</span>
+            <span class="sr-pill">VIE</span>
+          </div>
+          <div class="sr-bar" aria-hidden="true"></div>
+          <div class="sr-hours">
+            <span>07:00</span><em aria-hidden="true">—</em><span>22:00</span>
+          </div>
+          <span class="sr-badge open">ABIERTO</span>
+        </div>
+
+        <div class="sched-row reveal rd2" role="listitem" id="sched-sa">
+          <div class="sr-days">
+            <span class="sr-pill">SÁB</span>
+          </div>
+          <div class="sr-bar" aria-hidden="true"></div>
+          <div class="sr-hours">
+            <span>09:00</span><em aria-hidden="true">—</em><span>18:00</span>
+          </div>
+          <span class="sr-badge open">ABIERTO</span>
+        </div>
+
+        <div class="sched-row sched-off reveal rd3" role="listitem" id="sched-do">
+          <div class="sr-days">
+            <span class="sr-pill pill-off">DOM</span>
+          </div>
+          <div class="sr-bar" aria-hidden="true"></div>
+          <div class="sr-hours sr-closed">
+            <span>Descansamos para volver más fuertes</span>
+          </div>
+          <span class="sr-badge closed">CERRADO</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ TRAINERS ════════════════ -->
+  <section class="trainers section" id="trainers">
+    <div class="container">
+      <div class="section-header center reveal">
+        <div class="section-eyebrow">
+          <span class="ey-line" aria-hidden="true"></span>
+          <span>// 04 — EQUIPO</span>
+        </div>
+        <h2 class="section-title">NUESTROS<br><em>ENTRENADORES.</em></h2>
+      </div>
+
+      <div class="trainers-grid">
+
+        <div class="tr-card reveal rd1">
+          <div class="tr-img">
+            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=600&q=80" alt="Lucas Gómez – Musculación" loading="lazy" />
+            <div class="tr-hover" aria-hidden="true">
+              <p class="tr-spec">ESPECIALIDAD</p>
+              <p>Musculación & Hipertrofia</p>
+            </div>
+            <span class="tr-idx" aria-hidden="true">01</span>
+          </div>
+          <div class="tr-info">
+            <h3>Lucas Gómez</h3>
+            <p>Especialista en Musculación · 7 años</p>
+            <div class="tr-tags">
+              <span>Hipertrofia</span><span>Fuerza</span><span>Volumen</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tr-card tr-feat reveal rd2">
+          <div class="tr-img">
+            <img src="https://images.unsplash.com/photo-1609899537878-47b3b4a4c8a5?w=700&q=80" alt="Martina Ruiz – Funcional" loading="lazy" />
+            <div class="tr-hover" aria-hidden="true">
+              <p class="tr-spec">ESPECIALIDAD</p>
+              <p>Entrenamiento Funcional & HIIT</p>
+            </div>
+            <span class="tr-idx tr-idx-feat" aria-hidden="true">02</span>
+          </div>
+          <div class="tr-info">
+            <h3>Martina Ruiz</h3>
+            <p>Instructora Funcional · 5 años</p>
+            <div class="tr-tags">
+              <span>Funcional</span><span>HIIT</span><span>Cardio</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tr-card reveal rd3">
+          <div class="tr-img">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80" alt="Diego Fernández – Entrenador Personal" loading="lazy" />
+            <div class="tr-hover" aria-hidden="true">
+              <p class="tr-spec">ESPECIALIDAD</p>
+              <p>Entrenamiento Personal & Nutrición</p>
+            </div>
+            <span class="tr-idx" aria-hidden="true">03</span>
+          </div>
+          <div class="tr-info">
+            <h3>Diego Fernández</h3>
+            <p>Entrenador Personal · 9 años</p>
+            <div class="tr-tags">
+              <span>Personal</span><span>Nutrición</span><span>Coaching</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ GALLERY ════════════════ -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header center reveal">
+        <div class="section-eyebrow">
+          <span class="ey-line" aria-hidden="true"></span>
+          <span>// 05 — GALERÍA</span>
+        </div>
+        <h2 class="section-title">NUESTRO<br><em>ESPACIO.</em></h2>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gi gi-tall reveal">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=900&q=80" alt="Sala principal PowerZone" loading="lazy" />
+        <span class="gi-lbl">SALA PRINCIPAL</span>
+      </div>
+      <div class="gi reveal rd1">
+        <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=600&q=80" alt="Zona cardio" loading="lazy" />
+        <span class="gi-lbl">ZONA CARDIO</span>
+      </div>
+      <div class="gi reveal rd2">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&q=80" alt="Clases grupales" loading="lazy" />
+        <span class="gi-lbl">CLASES GRUPALES</span>
+      </div>
+      <div class="gi gi-wide reveal rd3">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1000&q=80" alt="Pesas libres" loading="lazy" />
+        <span class="gi-lbl">PESAS LIBRES</span>
+      </div>
+      <div class="gi reveal rd4">
+        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600&q=80" alt="Sala de spinning" loading="lazy" />
+        <span class="gi-lbl">SPINNING</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ CONTACT ════════════════ -->
+  <section class="contact section" id="contact">
+    <div class="container contact-grid">
+
+      <div class="ct-copy">
+        <div class="section-eyebrow reveal">
+          <span class="ey-line" aria-hidden="true"></span>
+          <span>// 06 — CONTACTO</span>
+        </div>
+        <h2 class="section-title reveal rd1">
+          ¿LISTO PARA<br><em>EL PRIMER</em><br>PASO?
+        </h2>
+        <p class="body-text reveal rd2">
+          Escribinos por WhatsApp y un asesor te ayuda a elegir el plan que mejor se adapta a tus objetivos. Sin compromiso, sin letra chica.
+        </p>
+        <div class="ct-info reveal rd3">
+          <a href="https://wa.me/5491123456789" class="ct-row" target="_blank" rel="noopener noreferrer">
+            <span class="ct-icon">📱</span>
+            <div><strong>WhatsApp</strong><span>+54 9 11 2345-6789</span></div>
+          </a>
+          <a href="https://instagram.com/powerzonegym" class="ct-row" target="_blank" rel="noopener noreferrer">
+            <span class="ct-icon">📸</span>
+            <div><strong>Instagram</strong><span>@powerzonegym</span></div>
+          </a>
+          <div class="ct-row">
+            <span class="ct-icon">📍</span>
+            <div><strong>Ubicación</strong><span>San Justo, Buenos Aires</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ct-card reveal rd2">
+        <div class="ct-live">
+          <span class="ct-dot" aria-hidden="true"></span>
+          <span>Respondemos al instante</span>
+        </div>
+        <p class="ct-heading">Hablemos<br><span>ahora.</span></p>
+        <p class="ct-sub">Nuestro equipo te responde en el horario del gym para asesorarte en tiempo real.</p>
+        <a href="https://wa.me/5491123456789?text=Hola%21%20Quiero%20consultar%20sobre%20los%20planes%20de%20PowerZone%20Gym.%20%C2%BFPodr%C3%ADan%20asesorarme%3F"
+           class="btn btn-wa"
+           target="_blank"
+           rel="noopener noreferrer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          ESCRIBIR POR WHATSAPP
+        </a>
+        <a href="https://instagram.com/powerzonegym" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">VER INSTAGRAM</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════ FOOTER ════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="ft-top">
+        <a href="#hero" class="ft-logo">POWER<span>ZONE</span></a>
+        <nav class="ft-nav" aria-label="Navegación de pie de página">
+          <a href="#about">Nosotros</a>
+          <a href="#plans">Planes</a>
+          <a href="#schedule">Horarios</a>
+          <a href="#trainers">Equipo</a>
+          <a href="#contact">Contacto</a>
+        </nav>
+      </div>
+      <div class="ft-bottom">
+        <p>© 2025 PowerZone Gym · San Justo, Buenos Aires</p>
+        <p>Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Cerrar imagen">✕</button>
+    <img class="lb-img" id="lbImg" src="" alt="" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
